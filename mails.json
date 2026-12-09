@@ -1,0 +1,46 @@
+[
+ {
+  "id": "01",
+  "cat": "accuse",
+  "title": "Réception de la candidature et transmission",
+  "fr": "Bonjour,\n\nNous vous remercions de l’intérêt porté à nos Campings-Villages Les Méditerranées.\nNous accusons réception de votre candidature et nous la transmettons au Responsable du service concerné pour étude.\nSans réponse de sa part sous **15 jours**, veuillez considérer votre candidature comme non retenue.\n\nNous vous adressons nos meilleures salutations,\n\nLe Service Recrutement",
+  "en": "Bonjour,\n\nNous vous remercions de l’intérêt porté à nos Campings-Villages Les Méditerranées.\nNous accusons réception de votre candidature et nous la transmettons au Responsable du service concerné pour étude.\nSans réponse de sa part sous **15 jours**, veuillez considérer votre candidature comme non retenue.\n\nNous vous adressons nos meilleures salutations,\n\nLe Service Recrutement",
+  "subject": {
+   "fr": "Réception de votre candidature",
+   "en": "Réception de votre candidature"
+  }
+ },
+ {
+  "id": "02",
+  "cat": "suivi",
+  "title": "Candidature retenue pour un entretien",
+  "fr": "Bonjour,\n\nPour faire suite à votre candidature, je vous propose de nous rencontrer pour échanger sur le poste à pourvoir.\nJe vous laisse fixer le rendez-vous selon vos disponibilités ; voici les miennes :\n**Du lundi au vendredi, de 9 h 30 à 16 h.**\n\nDans l’attente de votre retour,\n\nCordialement,",
+  "en": "Bonjour,\n\nPour faire suite à votre candidature, je vous propose de nous rencontrer pour échanger sur le poste à pourvoir.\nJe vous laisse fixer le rendez-vous selon vos disponibilités ; voici les miennes :\n**Du lundi au vendredi, de 9 h 30 à 16 h.**\n\nDans l’attente de votre retour,\n\nCordialement,",
+  "subject": {
+   "fr": "Suivi de votre candidature",
+   "en": "Suivi de votre candidature"
+  }
+ },
+ {
+  "id": "03",
+  "cat": "suivi",
+  "title": "Candidature non retenue à la suite d’un entretien",
+  "fr": "Bonjour,\n\nJe vous remercie pour ce temps d’échange à l’occasion de notre entretien. Toutefois, nous n’allons pas donner suite à votre candidature ; en effet, nous souhaitons trouver d’autres profils correspondant au plus près de nos attentes.\n\nEn vous souhaitant bonne continuation,\n\nCordialement,",
+  "en": "Bonjour,\n\nJe vous remercie pour ce temps d’échange à l’occasion de notre entretien. Toutefois, nous n’allons pas donner suite à votre candidature ; en effet, nous souhaitons trouver d’autres profils correspondant au plus près de nos attentes.\n\nEn vous souhaitant bonne continuation,\n\nCordialement,",
+  "subject": {
+   "fr": "Suivi de candidature",
+   "en": "Suivi de candidature"
+  }
+ },
+ {
+  "id": "04",
+  "cat": "embauche",
+  "title": "Candidature retenue pour une embauche",
+  "fr": "Bonjour,\n\nPour faire suite à notre entretien, je tenais à vous informer/confirmer que votre candidature a été retenue pour la période du **…/… au …/…** au poste de **Réceptionniste** ; pour rappel, retrouvez ci-dessous quelques modalités du contrat :\n• Rémunération brut/net mensuel : **……**\n• Type de contrat : CDD saisonnier 35 h/semaine\n\nVotre candidature sera positionnée sur le planning des embauches du service Réception pour la saison 2027.\n\nVous allez recevoir une invitation pour télécharger et créer votre espace sur l’application Staff & Go (surveillez votre dossier « Spams » ou « Courriers indésirables »). Cette démarche est nécessaire au déclenchement de votre embauche.\n\nRendez-vous à la Réception du camping Nouvelle Floride à **9 h** le jour de votre prise de poste.\n\n**[S’il y a lieu]** Pour faire suite à votre demande de logement, retrouvez ci-après les caractéristiques ainsi que les modalités :\n• Type de logement : chambre solo dans un MH 3 ch (côté Terre Beach Garden)\n• Période : du 18/03 au 29/09/2027\n• Tarif mensuel : 100 € (déduit de votre salaire)\n• Une caution de 150 € vous sera demandée à votre arrivée, à la remise des clés (en chèque ou en espèces)\n• Veuillez prévoir votre linge de lit, vos serviettes de toilette et vos torchons de cuisine.\n\nJe vous remercie de bien vouloir me contacter quelques jours avant votre arrivée pour fixer le rendez-vous au cours duquel je vous remettrai les clés.\n\n**[S’il y a lieu]** Par ailleurs, comme demandé, je vous fais parvenir dans les prochains jours votre promesse d’embauche.\n\nÀ très bientôt,\n\nCordialement,",
+  "en": "Bonjour,\n\nPour faire suite à notre entretien, je tenais à vous informer/confirmer que votre candidature a été retenue pour la période du **…/… au …/…** au poste de **Réceptionniste** ; pour rappel, retrouvez ci-dessous quelques modalités du contrat :\n• Rémunération brut/net mensuel : **……**\n• Type de contrat : CDD saisonnier 35 h/semaine\n\nVotre candidature sera positionnée sur le planning des embauches du service Réception pour la saison 2027.\n\nVous allez recevoir une invitation pour télécharger et créer votre espace sur l’application Staff & Go (surveillez votre dossier « Spams » ou « Courriers indésirables »). Cette démarche est nécessaire au déclenchement de votre embauche.\n\nRendez-vous à la Réception du camping Nouvelle Floride à **9 h** le jour de votre prise de poste.\n\n**[S’il y a lieu]** Pour faire suite à votre demande de logement, retrouvez ci-après les caractéristiques ainsi que les modalités :\n• Type de logement : chambre solo dans un MH 3 ch (côté Terre Beach Garden)\n• Période : du 18/03 au 29/09/2027\n• Tarif mensuel : 100 € (déduit de votre salaire)\n• Une caution de 150 € vous sera demandée à votre arrivée, à la remise des clés (en chèque ou en espèces)\n• Veuillez prévoir votre linge de lit, vos serviettes de toilette et vos torchons de cuisine.\n\nJe vous remercie de bien vouloir me contacter quelques jours avant votre arrivée pour fixer le rendez-vous au cours duquel je vous remettrai les clés.\n\n**[S’il y a lieu]** Par ailleurs, comme demandé, je vous fais parvenir dans les prochains jours votre promesse d’embauche.\n\nÀ très bientôt,\n\nCordialement,",
+  "subject": {
+   "fr": "Candidature retenue",
+   "en": "Candidature retenue"
+  }
+ }
+]
